@@ -22,7 +22,6 @@ in
     # Use the systemd-boot EFI boot loader.
     boot = {
       consoleLogLevel = 0;
-      initrd.verbose = false;
       kernelParams = [
         "quiet"
         "splash"

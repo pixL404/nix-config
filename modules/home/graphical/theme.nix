@@ -20,26 +20,29 @@ in
 
       catppuccin = {
         enable = true;
-        autoEnable = true;
+        autoEnable = false;
         flavor = "frappe";
         accent = "lavender";
 
         #programs
-        waybar.enable = true;
-        # gtk.enable = true;
-        kvantum.enable = true;
-        hyprland.enable = true;
-        foot.enable = true;
-        dunst.enable = true;
+        # waybar.enable = true;
+        # # gtk.enable = true;
+        # kvantum.enable = true;
+        # hyprland.enable = true;
+        # foot.enable = true;
+        # dunst.enable = true;
 
-        vscode.profiles.default.settings = {
-          accent = "lavender";
-          boldKeywords = true;
-          bracketMode = "rainbow";
-          italicComments = true;
-          italicKeywords = true;
-          extraBordersEnabled = false;
-          workbenchMode = "default";
+        vscode.profiles.default = {
+          enable = true;
+          settings = {
+            accent = "lavender";
+            boldKeywords = true;
+            bracketMode = "rainbow";
+            italicComments = true;
+            italicKeywords = true;
+            extraBordersEnabled = false;
+            workbenchMode = "default";
+          };
         };
       };
 
@@ -64,13 +67,13 @@ in
           inputs'.mcmojave-hyprcursor.packages.default
         ];
 
-        pointerCursor = {
-          hyprcursor.enable = true;
-          gtk.enable = true;
-          package = inputs'.mcmojave-hyprcursor.packages.default;
-          name = "McMojave";
-          size = 32;
-        };
+      #   pointerCursor = {
+      #     hyprcursor.enable = true;
+      #     gtk.enable = true;
+      #     package = inputs'.mcmojave-hyprcursor.packages.default;
+      #     name = "McMojave";
+      #     size = 32;
+      #   };
       };
     };
   };
