@@ -28,6 +28,8 @@
       flaresolverr.enable = true;
 
       pihole.enable = true;
+
+      home-assistant.enable = true;
     };
   };
 

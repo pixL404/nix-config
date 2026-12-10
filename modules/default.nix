@@ -52,6 +52,9 @@
     ./system/services/arr/torrent.nix
     ./system/services/caddy.nix
     ./system/services/evremap.nix
+    ./system/services/home-assistant/default.nix
+    ./system/services/home-assistant/mqtt.nix
+    ./system/services/home-assistant/zigbee2mqtt.nix
     ./system/services/ollama.nix
     ./system/services/openrgb.nix
     ./system/services/pihole.nix
